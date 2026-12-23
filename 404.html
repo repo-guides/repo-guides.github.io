@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url=https://repo-guides.github.io/en/">
+  <title>Redirecting to Repo Guides</title>
+  <script>
+    const destination = new URL('/en/', location.origin);
+    destination.search = location.search;
+    destination.hash = location.hash;
+    location.replace(destination);
+  </script>
+</head>
+<body>
+  <p>Redirecting to <a href="https://repo-guides.github.io/en/">Repo Guides</a>…</p>
+</body>
+</html>
